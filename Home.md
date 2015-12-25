@@ -39,6 +39,7 @@ Links of note / references for discussion:
 
 ### Routers
 
+- [Architecting iOS Apps with VIPER](https://www.objc.io/issues/13-architecture/viper/)
 - [A Simple Way to Route with Redux](http://jlongster.com/A-Simple-Way-to-Route-with-Redux)
 - [redux-simple-router](https://github.com/rackt/redux-simple-router)
 - [redux-react-router](https://github.com/acdlite/redux-router)
